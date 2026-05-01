@@ -13,7 +13,7 @@ It is connected with the website: **[Maths for a Fairer World](https://mathsforf
   LinkedIn: [Aarav Singla](https://www.linkedin.com/in/aaravsingla/)
 
 - **Advik Gupta**  
-  LinkedIn: [Advik Gupta](https://www.linkedin.com/in/advik-gupta/)
+  GitHub: [advikgupta2010](https://github.com/advikgupta2010)
 
 ---
 
