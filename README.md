@@ -1,6 +1,6 @@
 # Maths for a Fairer World: Fairness, Bias and Game Theory Notes
 
-This repository contains student-friendly lecture notes and research summaries on how mathematics can help us understand fairness, bias, incentives, cooperation, and better decision-making.
+This repository contains student-friendly lecture notes, research summaries, and dataset references on how mathematics can help us understand fairness, bias, incentives, cooperation, and better decision-making.
 
 It is connected with the website: **[Maths for a Fairer World](https://mathsforfairness.org/)**
 
@@ -25,15 +25,16 @@ The notes are written in simple language for students who want to understand how
 - identify gaps,
 - understand hidden bias,
 - study incentives and cooperation,
+- explore public datasets,
 - and design better decisions.
 
-The repository connects three main ideas:
+The repository connects five learning areas:
 
 1. **Math for Fairness** — How can outcomes be compared properly?
 2. **Maths for Biases** — Are some groups facing hidden disadvantage?
 3. **Game Theory** — How do people make decisions when their choices affect each other?
-
-It also includes a research review folder with selected papers and references on fairness, bias, and game theory.
+4. **Research Paper Review** — What have researchers studied about fairness, bias, and mechanism design?
+5. **Datasets for Fairness Problems** — Which public datasets can be used to study fairness and bias in practice?
 
 ---
 
@@ -49,7 +50,9 @@ Math-Fairness-Bias-Game-Theory-Lecture-Notes/
 │   └── lecture-notes.md
 ├── 03-game-theory/
 │   └── lecture-notes.md
-└── 04-research-paper-review/
+├── 04-research-paper-review/
+│   └── README.md
+└── 05-datasets-for-fairness-problems/
     └── README.md
 ```
 
@@ -59,13 +62,14 @@ Math-Fairness-Bias-Game-Theory-Lecture-Notes/
 
 Start with **Math for Fairness**, then read **Maths for Biases**, and finally read **Game Theory**.
 
-After completing the lecture notes, read the **Research Paper Review** folder to see how these ideas connect with published research.
+After completing the lecture notes, read the **Research Paper Review** folder to see how these ideas connect with published research. Then explore the **Datasets for Fairness Problems** folder to understand which public datasets can be used for practical examples.
 
 ```text
 Fairness asks: Are outcomes being compared properly?
 Bias asks: Are some groups facing hidden disadvantage?
 Game theory asks: How do incentives and choices shape decisions?
 Research review asks: What have researchers studied about these ideas?
+Datasets ask: What public data can be used to explore fairness questions?
 ```
 
 ---
@@ -83,6 +87,8 @@ Research review asks: What have researchers studied about these ideas?
 - Coordination games
 - Nash equilibrium
 - Mechanism design
+- Public fairness datasets
+- Dataset-based mini project ideas
 - Responsible use of mathematical indicators
 
 ---
@@ -97,6 +103,6 @@ Visit the project website here:
 
 ## Responsible Use
 
-These notes are for learning. Mathematical indicators should be used carefully. A number can show a pattern, but human judgement is needed to understand the reason behind the pattern.
+These notes and dataset references are for learning. Mathematical indicators should be used carefully. A number can show a pattern, but human judgement is needed to understand the reason behind the pattern.
 
-Fairness cannot be proved by one formula. Mathematics can help identify signals, compare outcomes, and ask better questions, but context and human judgement are always important.
+Fairness cannot be proved by one formula or one dataset. Mathematics can help identify signals, compare outcomes, and ask better questions, but context and human judgement are always important.
