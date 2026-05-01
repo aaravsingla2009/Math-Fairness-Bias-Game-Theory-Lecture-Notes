@@ -2,7 +2,7 @@
 
 This folder collects important research papers and learning references related to fairness, bias, incentives, game theory, and decision-making. The purpose is to help students understand how mathematical ideas can be used to study fairer systems.
 
-This is part of **Maths for a Fairer World**, a student-led learning project by Aarav Singla.
+This is part of **Maths for a Fairer World**.
 
 ---
 
