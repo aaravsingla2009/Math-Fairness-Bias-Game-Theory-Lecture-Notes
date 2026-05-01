@@ -176,44 +176,6 @@ Fairness can mean different things before and after a decision is made. A system
 
 ---
 
-## Possible Student Research Question
-
-Aarav can develop a student paper around this question:
-
-**How can simple mathematical fairness metrics and game-theory ideas help students understand bias, cooperation, and better decision-making?**
-
-This question is suitable because it connects:
-
-- Fairness metrics
-- Bias measurement
-- Game theory
-- Incentives
-- Social impact
-- Student-friendly mathematical explanation
-
----
-
-## Possible Paper Structure
-
-### Title
-
-**Mathematics for a Fairer World: A Student Review of Fairness Metrics, Bias and Game Theory**
-
-### Abstract
-
-This paper explores how mathematical tools can help students understand fairness, bias and decision-making. It reviews ideas from algorithmic fairness, including statistical parity, disparate impact, individual fairness and equality of opportunity. It also introduces game-theory concepts such as incentives, coordination games, mechanism design and Nash equilibrium. The paper argues that fairness cannot be captured by a single number, but mathematical reasoning can help identify gaps, ask better questions and design more responsible systems.
-
-### Sections
-
-1. Introduction: Why fairness needs mathematical thinking
-2. Fairness metrics: Measuring gaps and outcomes
-3. Bias analysis: Hidden barriers and unequal patterns
-4. Game theory: Incentives, cooperation and decision-making
-5. Limits of mathematical fairness
-6. Conclusion: Responsible use of numbers
-
----
-
 ## Responsible Use Note
 
 This folder is for educational purposes. Fairness metrics should not be used as final proof of fairness or unfairness. They should be treated as signals that help people investigate outcomes more carefully.
