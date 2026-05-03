@@ -2,7 +2,7 @@
 
 This repository contains student-friendly lecture notes, research summaries, dataset references, and formula explanations on how mathematics can help us understand fairness, bias, incentives, cooperation, and better decision-making.
 
-It is connected with the website: **[Maths for a Fairer World](https://mathsforfairness.org/)**
+It is connected with the website: **[Maths for a Fairer World](https://maths-for-fairness.vercel.app/)**
 
 ---
 
@@ -108,7 +108,7 @@ Metrics ask: How can fairness, risk, support priority, and impact be calculated?
 
 Visit the project website here:
 
-**[https://mathsforfairness.org/](https://mathsforfairness.org/)**
+**[https://maths-for-fairness.vercel.app/](https://maths-for-fairness.vercel.app/)**
 
 ---
 
